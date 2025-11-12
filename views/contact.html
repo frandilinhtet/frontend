@@ -1,0 +1,66 @@
+<section class="container mx-auto py-16 px-4 max-w-lg">
+  <h2 class="text-4xl font-extrabold mb-8 text-blue-700 text-center">Get in Touch</h2>
+
+  <form ng-submit="submitForm()" class="bg-white p-8 rounded-2xl shadow-xl space-y-6">
+
+    <!-- Name Field -->
+    <div class="relative">
+      <input
+        id="name"
+        type="text"
+        placeholder=" "
+        class="peer w-full border border-gray-300 rounded-xl px-4 pt-6 pb-3 text-gray-800 placeholder-transparent focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none transition"
+        required
+      />
+      <label
+        for="name"
+        class="absolute left-4 top-3 text-gray-500 text-sm transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-500 peer-focus:text-sm"
+      >
+        Your Name
+      </label>
+    </div>
+
+    <!-- Email Field -->
+    <div class="relative">
+      <input
+        id="email"
+        type="email"
+        placeholder=" "
+        class="peer w-full border border-gray-300 rounded-xl px-4 pt-6 pb-3 text-gray-800 placeholder-transparent focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none transition"
+        required
+      />
+      <label
+        for="email"
+        class="absolute left-4 top-3 text-gray-500 text-sm transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-500 peer-focus:text-sm"
+      >
+        Your Email
+      </label>
+    </div>
+
+    <!-- Message Field -->
+    <div class="relative">
+      <textarea
+        id="message"
+        placeholder=" "
+        class="peer w-full border border-gray-300 rounded-xl px-4 pt-6 pb-3 text-gray-800 placeholder-transparent h-32 resize-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500 focus:outline-none transition"
+        required
+      ></textarea>
+      <label
+        for="message"
+        class="absolute left-4 top-3 text-gray-500 text-sm transition-all peer-placeholder-shown:top-6 peer-placeholder-shown:text-gray-400 peer-placeholder-shown:text-base peer-focus:top-3 peer-focus:text-gray-500 peer-focus:text-sm"
+      >
+        Your Message
+      </label>
+    </div>
+
+    <!-- Submit Button -->
+    <button
+      type="submit"
+      class="w-full bg-blue-700 hover:bg-blue-800 text-white font-semibold py-3 rounded-xl shadow-md transition-all transform hover:scale-105"
+      aria-label="Send your message"
+    >
+      Send Message
+    </button>
+
+  </form>
+</section>
